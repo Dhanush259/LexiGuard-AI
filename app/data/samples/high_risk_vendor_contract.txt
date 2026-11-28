@@ -1,0 +1,24 @@
+MASTER SERVICES AND VENDOR SUPPLY AGREEMENT
+
+This Agreement is entered into between BigCorp International ("Client") and Small Vendor Solutions ("Vendor").
+
+1. SCOPE AND DELIVERABLES
+Vendor shall provide custom cloud software architecture and consulting services according to statements of work issued by Client.
+
+2. UNCONDITIONAL AND UNLIMITED INDEMNIFICATION
+Vendor shall defend, indemnify, and hold harmless Client, its parent companies, affiliates, directors, officers, agents, and customers from and against ANY AND ALL losses, liabilities, claims, lawsuits, damages, costs, and expenses (including uncapped external legal fees) arising directly or indirectly out of any act, omission, delay, or performance under this Agreement, regardless of whether Client was partially or contributorily negligent.
+
+3. LIMITATION OF LIABILITY
+Client's total aggregate liability arising out of or related to this Agreement shall under no circumstances exceed the total sum of Fifty Dollars ($50.00). Under no circumstances shall Client be liable for any consequential, indirect, special, punitive, or incidental damages. IN CONTRAST, VENDOR'S LIABILITY UNDER THIS AGREEMENT SHALL BE COMPLETELY UNLIMITED AND SUBJECT TO NO CAP OR EXCLUSION WHATSOEVER.
+
+4. INTELLECTUAL PROPERTY GRAB
+Vendor hereby irrevocably assigns, transfers, and conveys to Client all rights, title, and interest worldwide in and to all inventions, software code, concepts, discoveries, and background IP created by Vendor at any time in its corporate history, whether before, during, or after the execution of this Agreement.
+
+5. NON-COMPETE AND RESTRAINT OF TRADE
+For a period of thirty-six (36) months following the termination of this Agreement, Vendor shall not directly or indirectly provide any services, engage in business, or consult with any company, anywhere in the world, that operates in the software, cloud, or technology industry.
+
+6. UNILATERAL TERMINATION FOR CONVENIENCE
+Client may terminate this Agreement or any pending Statement of Work at any time, for any reason or no reason, immediately upon verbal or email notice to Vendor, without incurring any liability or obligation to pay for unbilled or work-in-progress services. Vendor shall have no right to terminate this Agreement prior to five (5) years from the Effective Date.
+
+7. GOVERNING LAW AND EXCLUSIVE FORUM
+This Agreement shall be exclusively governed by the laws of the Cayman Islands, and Vendor irrevocably submits to the sole and exclusive personal jurisdiction of the courts of Grand Cayman, waiving all objections to venue and waiving all rights to a trial by jury.

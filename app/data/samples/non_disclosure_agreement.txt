@@ -1,0 +1,19 @@
+STANDARD MUTUAL CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT
+
+1. PARTIES
+This Mutual Non-Disclosure Agreement is entered into between Horizon Dynamics Inc. and Vertex Analytics Corp.
+
+2. DEFINITION OF CONFIDENTIAL INFORMATION
+Confidential Information includes technical information, source code, financial projections, customer lists, and proprietary roadmap documents marked as "Confidential" or disclosed under circumstances where confidentiality is reasonably apparent.
+
+3. OBLIGATIONS AND DUTY OF CARE
+Each party agrees to hold the other's confidential information in strict confidence and use the same standard of care (not less than reasonable care) it employs to guard its own proprietary information.
+
+4. PERPETUAL RESTRICTIONS
+Receiving party agrees that all confidentiality obligations with respect to all disclosed business plans shall continue indefinitely in perpetuity, with no expiration or carve-outs for information that enters public knowledge without fault.
+
+5. REMEDIES AND INJUNCTIVE RELIEF
+Breach of this Agreement will cause irreparable injury for which monetary damages are inadequate, entitling the disclosing party to seek injunctive relief in addition to damages.
+
+6. GOVERNING LAW
+Governed by the laws of the State of California, County of San Francisco.

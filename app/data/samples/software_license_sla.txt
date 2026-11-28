@@ -1,0 +1,17 @@
+ENTERPRISE CLOUD SOFTWARE LICENSE AND SERVICE LEVEL AGREEMENT (SLA)
+
+1. SUBSCRIPTION AND ACCESS GRANT
+Provider grants Customer a non-exclusive, non-transferable right to access and use the Cloud Intelligence Service during the Subscription Term solely for Customer's internal business operations.
+
+2. SERVICE LEVEL GUARANTEE
+Provider shall use commercially reasonable efforts to maintain a 99.9% Monthly Uptime Percentage. In the event Provider fails to meet the SLA commitment, Customer's sole and exclusive remedy shall be service credits applied to subsequent billing cycles.
+
+3. DATA PROTECTION AND GDPR COMPLIANCE
+Provider acts as Data Processor and Customer acts as Data Controller. Provider shall maintain administrative, physical, and technical safeguards in accordance with ISO/IEC 27001 standards. In the event of a confirmed personal data breach, Provider shall notify Customer within forty-eight (48) hours.
+
+4. MUTUAL LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES. EACH PARTY'S TOTAL AGGREGATE LIABILITY ARISING FROM THIS AGREEMENT SHALL BE CAPPED AT THE TOTAL FEES ACTUALLY PAID BY CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
+The foregoing limitations shall not apply to either party's breach of confidentiality obligations or willful misconduct.
+
+5. TERMINATION AND DATA RETURN
+Either party may terminate for material breach if such breach remains uncured thirty (30) days following written notice. Upon termination, Provider shall allow Customer thirty (30) days to export Customer Data before securely purging it from active storage.

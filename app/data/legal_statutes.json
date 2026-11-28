@@ -1,0 +1,102 @@
+[
+  {
+    "id": "STAT-001",
+    "domain": "Contract Law",
+    "title": "Enforceability of Unilateral Limitation of Liability Clauses",
+    "code_reference": "Uniform Commercial Code § 2-719 / Restatement (Second) of Contracts § 208",
+    "keywords": ["liability", "limitation of liability", "cap", "damages", "consequential damages", "unconscionability"],
+    "summary": "Clauses attempting to eliminate all liability for gross negligence, willful misconduct, or that cause a contract to fail of its essential purpose are generally unenforceable and void for unconscionability.",
+    "analysis_guidance": "Examine if liability is capped at a negligible amount (e.g. $100 or fees paid in last 1 month) while liabilities on the other party remain uncapped. If gross negligence or intentional torts are excluded from liability, flag as High Risk.",
+    "standard_mitigation": "Insert mutual liability caps tied to 12 months of trailing fees, and carve out exclusions only for confidentiality breaches, IP infringement indemnification, and gross negligence."
+  },
+  {
+    "id": "STAT-002",
+    "domain": "Contract Law",
+    "title": "Broad & Asymmetric Indemnification Obligations",
+    "code_reference": "Common Law Contract Principles / Cal. Civ. Code § 2778",
+    "keywords": ["indemnify", "indemnification", "hold harmless", "defend", "third-party claims", "loss"],
+    "summary": "Indemnification clauses requiring one party to indemnify for 'any and all losses' regardless of proximate cause or fault impose catastrophic financial exposure.",
+    "analysis_guidance": "Check whether indemnification is mutual, whether it is restricted to third-party claims arising from gross negligence or material breach, and whether the indemnitor has the right to control defense.",
+    "standard_mitigation": "Narrow indemnification strictly to third-party claims resulting directly from proven material breach, gross negligence, or willful misconduct. Exclude indirect or consequential liabilities."
+  },
+  {
+    "id": "STAT-003",
+    "domain": "Employment & Labor",
+    "title": "Post-Employment Non-Compete and Restrictive Covenants",
+    "code_reference": "FTC Non-Compete Final Rule 16 CFR Part 910 / Cal. Bus. & Prof. Code § 16600",
+    "keywords": ["non-compete", "covenant not to compete", "restraint of trade", "geographic restriction", "non-solicitation"],
+    "summary": "Overly broad non-compete agreements spanning excessive durations (e.g., > 12 months) or vast geographic boundaries are deemed anti-competitive restraints on trade and are legally void or subject to blue-pencil doctrine.",
+    "analysis_guidance": "Identify time period and geographic boundaries. Durations exceeding 6-12 months or worldwide clauses without legitimate business interest justification are high risk.",
+    "standard_mitigation": "Limit non-compete restrictions to reasonable temporal limits (e.g. 6 months), narrow geographical scopes where the employer actively trades, and consider replacing with targeted customer non-solicitation."
+  },
+  {
+    "id": "STAT-004",
+    "domain": "Intellectual Property",
+    "title": "Work-for-Hire and Assignment of Pre-existing IP",
+    "code_reference": "17 U.S. Code § 101 / Copyright Act / Patent Act 35 U.S.C.",
+    "keywords": ["intellectual property", "work for hire", "ip assignment", "background ip", "proprietary rights", "moral rights"],
+    "summary": "Overbroad IP assignment clauses that capture pre-existing inventions, background IP, or personal creations made outside company hours without company resources are inequitable and legally contested.",
+    "analysis_guidance": "Ensure clear distinction between 'Deliverables/Foreground IP' created specifically under the agreement versus 'Background/Pre-existing IP' owned prior to the engagement.",
+    "standard_mitigation": "Include an express carve-out reserving ownership of contractor's background IP, licensing it only on a non-exclusive, royalty-free basis solely as necessary to utilize the deliverables."
+  },
+  {
+    "id": "STAT-005",
+    "domain": "Data Privacy & Cybersecurity",
+    "title": "Data Protection, Security Breach Notification & Controller Obligations",
+    "code_reference": "GDPR Articles 28 & 33 / CCPA Cal. Civ. Code § 1798.100 / Information Technology Act § 43A",
+    "keywords": ["gdpr", "personal data", "data breach", "privacy", "controller", "processor", "dpa", "security incidents"],
+    "summary": "Organizations processing personal identifying information (PII) must notify supervisory authorities within 72 hours of becoming aware of a breach and maintain adequate technical and organizational safeguards.",
+    "analysis_guidance": "Check for Data Processing Addendum (DPA) requirements, audit rights, breach notification timelines, and data return/destruction upon termination.",
+    "standard_mitigation": "Mandate immediate notice of security incidents within 24-48 hours, explicit adherence to GDPR/CCPA data transfer mechanisms, and periodic third-party security audits (SOC 2, ISO 27001)."
+  },
+  {
+    "id": "STAT-006",
+    "domain": "Contract Law",
+    "title": "Unilateral Termination for Convenience without Cure Period",
+    "code_reference": "Restatement (Second) of Contracts § 237 / UCC § 2-106",
+    "keywords": ["termination", "convenience", "notice period", "cure period", "default", "breach"],
+    "summary": "Clauses allowing one party to terminate immediately without cause while binding the other party to long-term commitments create unmitigated economic risk.",
+    "analysis_guidance": "Check if termination for cause requires a mandatory written notice and 30-day cure period. Verify whether termination for convenience grants at least 30-60 days advance written notice and payment for work completed.",
+    "standard_mitigation": "Require mutual termination rights with 30-60 days prior written notice, payment for work performed up to termination date, and a minimum 30-day cure period for curable breaches."
+  },
+  {
+    "id": "STAT-007",
+    "domain": "Dispute Resolution",
+    "title": "Mandatory Binding Arbitration and Choice of Forum",
+    "code_reference": "Federal Arbitration Act (9 U.S.C. § 1 et seq.) / New York Convention",
+    "keywords": ["arbitration", "governing law", "jurisdiction", "venue", "dispute resolution", "waiver of jury trial"],
+    "summary": "Forcing distant geographic venues or unilateral arbitration where one party bears all costs can be held procedurally unconscionable. Clear choice-of-law provisions prevent jurisdictional ambiguity.",
+    "analysis_guidance": "Assess if jurisdiction requires cross-border litigation or remote venues that would be economically prohibitive. Look for mutual mediation steps before binding arbitration.",
+    "standard_mitigation": "Specify a neutral, accessible forum and provide for tiered dispute resolution: good-faith executive negotiation (15 days), non-binding mediation (30 days), then binding arbitration."
+  },
+  {
+    "id": "STAT-008",
+    "domain": "Commercial Law",
+    "title": "Force Majeure and Frustration of Purpose",
+    "code_reference": "UCC § 2-615 / Restatement (Second) of Contracts § 261",
+    "keywords": ["force majeure", "act of god", "epidemic", "pandemic", "war", "impossibility", "frustration"],
+    "summary": "Excuses performance obligations upon the occurrence of unforeseen, unavoidable catastrophic events beyond the reasonable control of the affected party.",
+    "analysis_guidance": "Verify that financial inability or market fluctuations are explicitly excluded from force majeure claims, and that affected parties must give prompt written notice.",
+    "standard_mitigation": "Require prompt written notice within 5 business days of event, duty to mitigate impact, and option for either party to terminate if force majeure event exceeds 60-90 consecutive days."
+  },
+  {
+    "id": "STAT-009",
+    "domain": "Consumer Protection",
+    "title": "Unfair Contract Terms and Blanket Warranty Disclaimers",
+    "code_reference": "Consumer Protection Act / Magnuson-Moss Warranty Act 15 U.S.C. § 2301",
+    "keywords": ["warranty", "as is", "merchantability", "fitness for purpose", "consumer rights", "disclaimer"],
+    "summary": "Blanket disclaimers of all express and implied warranties in consumer transactions or software sales are scrutinized strictly and cannot disclaim minimum merchantability or fitness for intended use.",
+    "analysis_guidance": "Inspect whether software or goods come with basic SLA and warranty of conforming to documented specifications for at least 90 days.",
+    "standard_mitigation": "Provide a 90-day express warranty that deliverables perform in material conformity with documentation and specifications."
+  },
+  {
+    "id": "STAT-010",
+    "domain": "Corporate & Confidentiality",
+    "title": "Standard NDA Confidentiality Term and Carve-Outs",
+    "code_reference": "Defend Trade Secrets Act (DTSA) 18 U.S.C. § 1836 / Uniform Trade Secrets Act (UTSA)",
+    "keywords": ["confidentiality", "nda", "trade secrets", "disclosure", "perpetual", "whistleblower"],
+    "summary": "Valid confidentiality clauses must contain standard exclusions (publicly known, independently developed, rightful third-party receipt, required by legal process) and statutory whistleblower immunity notices.",
+    "analysis_guidance": "Flag NDAs that lack the 4 standard exceptions, or that assert trade secret status over general professional skills, or that lack required DTSA whistleblower notices.",
+    "standard_mitigation": "Include the 4 standard carve-outs, limit confidential obligations to 2-3 years (with trade secrets protected so long as they remain secrets), and include DTSA immunity notice."
+  }
+]

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>LexiGuard AI | Legal advisory and contract review</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f3a68'/%3E%3Cpath d='M16 6v20M9 10h14M9 10l-4 9h8zM23 10l-4 9h8z' stroke='%23fff' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="shell">
+    <!-- ============ Sidebar ============ -->
+    <aside class="rail">
+        <a class="brand" href="#advisor" aria-label="LexiGuard AI home">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M16 6v20M9 10h14M9 10l-4 9h8zM23 10l-4 9h8z"/></svg>
+            <span class="brand-name">LexiGuard</span>
+        </a>
+
+        <nav class="nav" aria-label="Main">
+            <a class="nav-link" href="#advisor" data-view="advisor">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+                <span>Legal advisor</span>
+            </a>
+            <a class="nav-link" href="#review" data-view="review">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>
+                <span>Contract review</span>
+            </a>
+            <a class="nav-link" href="#drafter" data-view="drafter">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M14 6l4 4"/></svg>
+                <span>Document drafter</span>
+            </a>
+            <a class="nav-link" href="#statutes" data-view="statutes">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/></svg>
+                <span>Statute library</span>
+            </a>
+            <a class="nav-link" href="#activity" data-view="activity">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+                <span>Activity log</span>
+            </a>
+        </nav>
+
+        <div class="rail-foot">
+            <div class="status" id="system-status" role="status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="system-status-text">Checking system</span>
+            </div>
+            <a class="rail-link" href="/docs" target="_blank" rel="noopener">API reference</a>
+        </div>
+    </aside>
+
+    <!-- ============ Main ============ -->
+    <main id="main" class="main" tabindex="-1">
+
+        <!-- ---------- Legal advisor ---------- -->
+        <section id="view-advisor" class="view" aria-labelledby="h-advisor" hidden>
+            <header class="view-head">
+                <h1 id="h-advisor">Legal advisor</h1>
+                <p>Ask a question about contract terms, liability, restrictive covenants, privacy or disputes. Answers cite the statutes and doctrines in the library.</p>
+            </header>
+
+            <div class="advisor">
+                <div id="chat" class="chat" aria-live="polite">
+                    <div class="chat-empty" id="chat-empty">
+                        <h2>What do you need to know?</h2>
+                        <p>Try one of these, or write your own question.</p>
+                        <ul class="prompts" id="prompt-list">
+                            <li><button type="button" data-query="Is a 36-month worldwide non-compete enforceable against a software engineer?">Is a 36-month worldwide non-compete enforceable against a software engineer?</button></li>
+                            <li><button type="button" data-query="Can a vendor cap its total liability at $50 while ours stays uncapped?">Can a vendor cap its total liability at $50 while ours stays uncapped?</button></li>
+                            <li><button type="button" data-query="What are our notification deadlines under GDPR if customer data is breached?">What are our notification deadlines under GDPR if customer data is breached?</button></li>
+                            <li><button type="button" data-query="Can a client end our contract immediately without a 30-day cure period?">Can a client end our contract immediately without a 30-day cure period?</button></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <form id="advisor-form" class="composer" autocomplete="off">
+                    <label for="advisor-input" class="sr-only">Your legal question</label>
+                    <textarea id="advisor-input" rows="1" maxlength="2000" placeholder="Ask about a clause, a statute or a risk"></textarea>
+                    <button type="submit" class="btn btn-primary" id="advisor-send">Ask</button>
+                </form>
+                <p class="fineprint">LexiGuard provides legal information, not legal advice. It does not create an attorney-client relationship.</p>
+            </div>
+        </section>
+
+        <!-- ---------- Contract review ---------- -->
+        <section id="view-review" class="view" aria-labelledby="h-review" hidden>
+            <header class="view-head">
+                <h1 id="h-review">Contract review</h1>
+                <p>Paste an agreement or load a sample. Each clause is scored for risk, explained, and paired with suggested replacement language.</p>
+            </header>
+
+            <div class="review">
+                <form id="review-form" class="panel review-input">
+                    <div class="field">
+                        <label for="doc-name">Document name</label>
+                        <input id="doc-name" type="text" maxlength="200" value="Untitled agreement">
+                    </div>
+
+                    <div class="field">
+                        <div class="field-row">
+                            <label for="contract-text">Contract text</label>
+                            <label class="link-btn" for="contract-file">Upload .txt file</label>
+                            <input id="contract-file" type="file" accept=".txt,.md,text/plain" class="sr-only">
+                        </div>
+                        <textarea id="contract-text" rows="14" placeholder="Paste the full agreement here. Numbered headings such as &quot;1. Termination&quot; help split it into clauses."></textarea>
+                        <p class="hint" id="char-count">0 characters</p>
+                    </div>
+
+                    <div class="field">
+                        <span class="label">Or start from a sample</span>
+                        <div class="samples" id="sample-list">
+                            <button type="button" data-sample="high_risk_vendor" class="sample">
+                                <span class="sample-dot risk-high" aria-hidden="true"></span>
+                                <span>Vendor agreement with one-sided terms</span>
+                            </button>
+                            <button type="button" data-sample="standard_nda" class="sample">
+                                <span class="sample-dot risk-medium" aria-hidden="true"></span>
+                                <span>Mutual NDA with no expiry</span>
+                            </button>
+                            <button type="button" data-sample="cloud_sla" class="sample">
+                                <span class="sample-dot risk-low" aria-hidden="true"></span>
+                                <span>Cloud license and SLA, balanced</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block" id="analyze-btn">Review contract</button>
+                </form>
+
+                <div class="review-output" id="review-output" aria-live="polite">
+                    <div class="empty" id="review-empty">
+                        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l8 8v30H12z"/><path d="M28 5v9h9M18 24h13M18 31h13M18 38h8"/></svg>
+                        <h2>No contract reviewed yet</h2>
+                        <p>Load a sample or paste your own text, then choose Review contract.</p>
+                    </div>
+
+                    <div id="review-results" hidden>
+                        <div class="verdict" id="verdict">
+                            <div class="verdict-main">
+                                <div>
+                                    <h2 class="doc-title" id="result-title">Agreement</h2>
+                                    <p class="verdict-line"><span id="risk-level" class="risk-word"></span></p>
+                                    <p class="verdict-summary" id="risk-summary"></p>
+                                </div>
+                                <div class="score" aria-label="Overall risk score">
+                                    <span class="score-num" id="risk-score">0</span><span class="score-unit">/100</span>
+                                </div>
+                            </div>
+                            <div class="meter" role="img" id="meter" aria-label="Risk scale">
+                                <div class="meter-fill" id="meter-fill"></div>
+                                <span class="meter-tick" style="left:40%"></span>
+                                <span class="meter-tick" style="left:70%"></span>
+                            </div>
+                            <div class="meter-scale" aria-hidden="true"><span>Low</span><span style="left:40%">Moderate</span><span style="left:70%">High</span></div>
+                        </div>
+
+                        <div class="filters" role="group" aria-label="Filter clauses by risk">
+                            <button type="button" class="chip is-on" data-filter="ALL" aria-pressed="true">All <b id="count-total">0</b></button>
+                            <button type="button" class="chip" data-filter="HIGH" aria-pressed="false"><i class="sample-dot risk-high"></i>High <b id="count-high">0</b></button>
+                            <button type="button" class="chip" data-filter="MEDIUM" aria-pressed="false"><i class="sample-dot risk-medium"></i>Medium <b id="count-med">0</b></button>
+                            <button type="button" class="chip" data-filter="LOW" aria-pressed="false"><i class="sample-dot risk-low"></i>Low <b id="count-low">0</b></button>
+                        </div>
+
+                        <ol class="clauses" id="clauses"></ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ---------- Document drafter ---------- -->
+        <section id="view-drafter" class="view" aria-labelledby="h-drafter" hidden>
+            <header class="view-head">
+                <h1 id="h-drafter">Document drafter</h1>
+                <p>Choose a template, fill in the details and generate a first draft. Have a qualified lawyer review it before use.</p>
+            </header>
+
+            <div class="drafter">
+                <form id="drafter-form" class="panel">
+                    <div class="field">
+                        <label for="template-select">Template</label>
+                        <select id="template-select"></select>
+                        <p class="hint" id="template-desc"></p>
+                    </div>
+                    <div id="template-fields" class="fields"></div>
+                    <button type="submit" class="btn btn-primary btn-block" id="draft-btn">Generate draft</button>
+                </form>
+
+                <div class="sheet-wrap">
+                    <div class="sheet-bar">
+                        <span id="sheet-title" class="sheet-title">Draft preview</span>
+                        <div class="sheet-actions">
+                            <button type="button" class="btn btn-quiet" id="draft-copy" disabled>Copy text</button>
+                            <button type="button" class="btn btn-quiet" id="draft-print" disabled>Print</button>
+                            <button type="button" class="btn btn-secondary" id="draft-download" disabled>Download .txt</button>
+                        </div>
+                    </div>
+                    <article class="sheet" id="sheet">
+                        <p class="sheet-empty" id="sheet-empty">Your draft will appear here once generated.</p>
+                        <pre id="draft-output" class="sheet-text" hidden></pre>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ---------- Statute library ---------- -->
+        <section id="view-statutes" class="view" aria-labelledby="h-statutes" hidden>
+            <header class="view-head">
+                <h1 id="h-statutes">Statute library</h1>
+                <p>The statutes, rules and doctrines the advisor draws on. Search by keyword or filter by area of law.</p>
+            </header>
+
+            <div class="toolbar">
+                <div class="field grow">
+                    <label for="statute-search" class="sr-only">Search statutes</label>
+                    <input id="statute-search" type="search" placeholder="Search by title, citation or keyword">
+                </div>
+                <div class="field">
+                    <label for="statute-domain" class="sr-only">Area of law</label>
+                    <select id="statute-domain"><option value="">All areas of law</option></select>
+                </div>
+                <p class="count" id="statute-count" role="status"></p>
+            </div>
+
+            <ul class="statutes" id="statute-list"></ul>
+        </section>
+
+        <!-- ---------- Activity log ---------- -->
+        <section id="view-activity" class="view" aria-labelledby="h-activity" hidden>
+            <header class="view-head view-head-row">
+                <div>
+                    <h1 id="h-activity">Activity log</h1>
+                    <p>A record of questions asked, contracts reviewed and documents drafted in this session.</p>
+                </div>
+                <button type="button" class="btn btn-quiet btn-danger" id="clear-log">Clear log</button>
+            </header>
+
+            <dl class="stats">
+                <div><dt>Questions asked</dt><dd id="stat-queries">0</dd></div>
+                <div><dt>Contracts reviewed</dt><dd id="stat-contracts">0</dd></div>
+                <div><dt>Documents drafted</dt><dd id="stat-drafted">0</dd></div>
+                <div><dt>Average contract risk</dt><dd id="stat-risk">0</dd></div>
+            </dl>
+
+            <div class="table-wrap">
+                <table class="log">
+                    <thead><tr><th scope="col">Time</th><th scope="col">Type</th><th scope="col">Details</th><th scope="col">ID</th></tr></thead>
+                    <tbody id="log-body"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<script src="/static/js/app.js"></script>
+</body>
+</html>

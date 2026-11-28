@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  lexiguard-app:
+    build: .
+    container_name: lexiguard-ai-legal-system
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - LLM_PROVIDER=local
+      - ENVIRONMENT=production
+      - DEBUG=False
+    restart: unless-stopped
+    volumes:
+      - ./app/data:/app/app/data
